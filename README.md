@@ -27,7 +27,7 @@ Double-click **`uninstall.bat`**. The button goes back to Play/Pause.
 
 ## Good to know
 
-- **Software mute, not headset mute.** This mutes the mic in Windows (the same as the mute toggle in Sound settings). Nothing gets through, but you won't hear the headset's own "mic off" voice prompt and its mic LED won't change. The scroll-wheel press still does the headset's hardware mute if you want that.
+- **Software mute, not headset mute.** This mutes the mic in Windows (the same as the mute toggle in Sound settings). Nothing gets through. The scroll-wheel press still does the headset's hardware mute if you want that.
 - **Answering calls:** the button no longer sends Play/Pause, so it can't answer calls in apps that use it.
 - Requires Windows 10/11 (needs .NET Framework 4.x, which is built in). iCUE can stay installed.
 
